@@ -29,7 +29,7 @@
 ## 👋 `man ajay`
 
 - 🌐 **Web:** products and business systems, from Laravel to SvelteKit
-- 📱 **Mobile:** offline-first Flutter apps, including **[Petsmate](https://www.petsmate.co.in)**
+- 📱 **Mobile:** offline-first Flutter apps for phone and tablet
 - ☁️ **Infrastructure:** Linux servers, containers, Proxmox, Terraform, monitoring
 - 📞 **Telecom:** dialers and contact-center software on Asterisk
 - 📡 **Hardware:** board repair, microcontrollers, OpenWrt on fibre routers
