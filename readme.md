@@ -1,60 +1,156 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Ajay
-============================================================================================================================
+<div align="center">
 
-Python|TypeScript|Dart Developer
---------------------------------
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+  <img src="assets/terminal-light.svg" width="860" alt="Terminal: Ajay Nautiyal, Dehradun. Developer, Debugger, Dad, Drifter, Dish Explorer.">
+</picture>
 
-* 🌍  I'm based in Dehradun, India
-* 🖥️  See my portfolio at [https://aju.nautiyal.dev](http://aju.nautiyal.dev)
-* ✉️  You can contact me at [aju@nautiyal.dev](mailto:aju@nautiyal.dev)
-* 🧠  I'm learning Flutter
+<br>
 
-<a href="https://www.twitter.com/ianautiyal" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/twitter/follow/ianautiyal?logo=twitter&style=for-the-badge&color=0891b2&labelColor=1c1917"
-/></a><a href="https://www.github.com/ianautiyal" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/ianautiyal?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-aju.nautiyal.dev-0891b2?style=for-the-badge&logo=safari&logoColor=white)](https://aju.nautiyal.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ianautiyal-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/ianautiyal)
+[![X](https://img.shields.io/badge/X-@ianautiyal-000000?style=for-the-badge&logo=x)](https://x.com/ianautiyal)
+[![Email](https://img.shields.io/badge/Email-aju@nautiyal.dev-ea4335?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:aju@nautiyal.dev)
+[![Instagram](https://img.shields.io/badge/Instagram-ianautiyal-e4405f?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ianautiyal)
+[![dev.to](https://img.shields.io/badge/dev.to-ianautiyal-0a0a0a?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/ianautiyal)
+[![Medium](https://img.shields.io/badge/Medium-ianautiyal-12100e?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ianautiyal)
 
-### Skills
+[![GitHub followers](https://img.shields.io/github/followers/ianautiyal?logo=github&style=flat-square&color=0891b2)](https://github.com/ianautiyal)
+[![X follow](https://img.shields.io/twitter/follow/ianautiyal?logo=x&style=flat-square&color=0891b2)](https://x.com/ianautiyal)
 
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a>
-<a href="https://dart.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dart-colored.svg" width="36" height="36" alt="Dart" /></a>
-<a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" width="36" height="36" alt="PHP" /></a>
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a>
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a>
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a>
-<a href="https://vuejs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vuejs-colored.svg" width="36" height="36" alt="Vue" /></a>
-<a href="https://angular.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/angularjs-colored.svg" width="36" height="36" alt="Angular" /></a>
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a>
-<a href="https://svelte.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/svelte-colored.svg" width="36" height="36" alt="Svelte" /></a>
-<a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a>
-<a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg" width="36" height="36" alt="Fast API" /></a>
-<a href="https://graphql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/graphql-colored.svg" width="36" height="36" alt="GraphQL" /></a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a>
-<a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" width="36" height="36" alt="Firebase" /></a>
-<a href="https://flask.palletsprojects.com/en/2.0.x/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flask-colored-dark.svg" width="36" height="36" alt="Flask" /></a>
-<a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/django-colored-dark.svg" width="36" height="36" alt="Django" /></a>
-<a href="https://laravel.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/laravel-colored.svg" width="36" height="36" alt="Laravel" /></a>
-<a href="https://flutter.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flutter-colored.svg" width="36" height="36" alt="Flutter" /></a>
-</p>
+**I work across the whole stack, from a UART header on a router board to the app in your pocket.**
 
+[🧰 Stack](#-the-stack-pick-a-layer) · [🗺️ What I build](#%EF%B8%8F-what-i-build) · [🧪 Workbench](#-on-my-workbench) · [📊 Activity](#-activity)
 
-### Socials
+</div>
 
-<p align="left"> <a href="https://www.dev.to/ianautiyal" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto-dark.svg" width="32" height="32" /></a> <a href="https://www.github.com/ianautiyal" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" width="32" height="32" /></a> <a href="http://www.instagram.com/ianautiyal" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /></a> <a href="https://www.linkedin.com/in/ianautiyal" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a> <a href="http://www.medium.com/ianautiyal" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium-dark.svg" width="32" height="32" /></a> <a href="https://www.twitter.com/ianautiyal" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /></a></p>
+---
 
-### Badges
+## 👋 `man ajay`
 
-<b>My GitHub Stats</b>
+- 🌐 **Web:** products and business systems, from Laravel to SvelteKit
+- 📱 **Mobile:** offline-first Flutter apps, including **[Petsmate](https://www.petsmate.co.in)**
+- ☁️ **Infrastructure:** Linux servers, containers, Proxmox, Terraform, monitoring
+- 📞 **Telecom:** dialers and contact-center software on Asterisk
+- 📡 **Hardware:** board repair, microcontrollers, OpenWrt on fibre routers
+- 🤖 **AI:** building with agents, MCP servers and local LLMs
+- 🏢 Nautiyal Group · on GitHub since 2015
 
-<a href="http://www.github.com/ianautiyal"><img src="https://github-readme-stats.vercel.app/api?username=ianautiyal&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="ianautiyal's GitHub stats" /></a>
+## 🧰 The stack (pick a layer)
 
-<a href="http://www.github.com/ianautiyal"><img src="https://github-readme-streak-stats.herokuapp.com/?user=ianautiyal&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+<details open>
+<summary><b>💻 Backend &amp; Full-Stack</b></summary>
+<br>
 
-<a href="http://www.github.com/ianautiyal"><img src="https://activity-graph.herokuapp.com/graph?username=ianautiyal&bg_color=1c1917&color=ffffff&line=0891b2&point=ffffff&area_color=1c1917&area=true&hide_border=true&custom_title=GitHub%20Commits%20Graph" alt="GitHub Commits Graph" /></a>
+<img src="https://skillicons.dev/icons?i=ts,js,nodejs,go,python,php,laravel,svelte,tailwind,react,vue,angular,fastapi,flask,django,graphql&perline=8" alt="TypeScript, JavaScript, Node.js, Go, Python, PHP, Laravel, Svelte, Tailwind, React, Vue, Angular, FastAPI, Flask, Django, GraphQL">
 
-<a href="https://github.com/ianautiyal" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ianautiyal&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+`SvelteKit` `Fastify` `Prisma` `Zod` `BullMQ` `Strapi` `REST` `WebSockets` `Webhooks` `Playwright` `Vitest`
 
-### Support Me
+</details>
 
-<a href="https://www.buymeacoffee.com/ianautiyal"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="200" /></a>
+<details>
+<summary><b>📱 Mobile</b></summary>
+<br>
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase" alt="Flutter, Dart, Firebase">
+
+`Offline-first` `Drift` `Push notifications` `Realtime sync` `Deep links` `Sentry`
+
+</details>
+
+<details>
+<summary><b>☁️ DevOps &amp; Cloud</b></summary>
+<br>
+
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,bash,docker,kubernetes,aws,terraform,ansible,nginx,git,githubactions&perline=12" alt="Linux, Ubuntu, Debian, Bash, Docker, Kubernetes, AWS, Terraform, Ansible, Nginx, Git, GitHub Actions">
+
+`Docker Compose` `Proxmox VE` `HAProxy` `CI/CD` `Server administration` `Storage & filesystems`
+
+</details>
+
+<details>
+<summary><b>🗄️ Data &amp; Observability</b></summary>
+<br>
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,sqlite,prometheus,grafana" alt="PostgreSQL, MySQL, Redis, MongoDB, SQLite, Prometheus, Grafana">
+
+`ClickHouse` `S3 object storage` `Loki` `Grafana Alloy` `Metrics & logs`
+
+</details>
+
+<details>
+<summary><b>🌐 Networking &amp; Security</b></summary>
+<br>
+
+`TCP/IP` `UDP` `HTTP/S` `DNS` `DHCP` `VLANs` `Routing` `PPPoE` `GPON` `WireGuard` `OpenVPN` `OPNsense` `OpenWrt` `Load balancing` `Packet analysis`
+
+</details>
+
+<details>
+<summary><b>📞 VoIP &amp; Telecom</b></summary>
+<br>
+
+`Asterisk` `ARI` `SIP` `SIP Trunking` `WebRTC` `JsSIP` `WebSockets` `IVR` `Dialer Systems` `Call Routing` `Contact Center Architecture` `Call Recording & Monitoring` `SIPp`
+
+</details>
+
+<details>
+<summary><b>🔌 Electronics &amp; Embedded</b></summary>
+<br>
+
+<img src="https://skillicons.dev/icons?i=c,cpp,arduino" alt="C, C++, Arduino">
+
+`ESP32` `STM32` `Embedded firmware` `UART` `PCB repair` `Power electronics` `Circuit troubleshooting`
+
+</details>
+
+## 🗺️ What I build
+
+```mermaid
+flowchart LR
+    A((Ajay)) --> W[🌐 Web]
+    A --> M[📱 Mobile]
+    A --> I[☁️ Infra]
+    A --> T[📞 Telecom]
+    A --> H[🔌 Hardware]
+    W --> W1[SvelteKit · Node.js · Laravel]
+    M --> M1[Flutter · offline-first]
+    I --> I1[Docker · Proxmox · Grafana]
+    T --> T1[Asterisk · SIP · WebRTC]
+    H --> H1[ESP32 · STM32 · OpenWrt]
+```
+
+## 🧪 On my workbench
+
+<details>
+<summary><b><code>$ ./debug --everything</code></b> &nbsp;(click to run)</summary>
+<br>
+
+```text
+[ L1 ] multimeter on the power rail ......... check the supply first
+[ L2 ] VLAN tags ............................ is it the right one?
+[ L3 ] routes, NAT, VPN ..................... where did the packet go?
+[ L4 ] tcpdump .............................. show me the packets
+[ L7 ] logs, metrics, traces ................ Grafana knows
+[ L8 ] user ................................. "it was working yesterday"
+```
+
+</details>
+
+## 📊 Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=ianautiyal&theme=transparent&hide_border=true&ring=0891b2&fire=0891b2&currStreakLabel=0891b2" alt="GitHub streak">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ianautiyal&theme=transparent" alt="Repositories per language">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ianautiyal/ianautiyal/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/ianautiyal/ianautiyal/output/snake.svg" alt="Snake eating my contribution graph">
+</picture>
+
+<br>
+
+<a href="https://www.buymeacoffee.com/ianautiyal"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="170" alt="Buy me a coffee"></a>
+
+</div>
